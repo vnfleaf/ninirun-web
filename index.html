@@ -38,13 +38,13 @@ var cv=document.getElementById("unity-canvas"),load=document.getElementById("loa
 ["gesturestart","contextmenu","dblclick"].forEach(function(e){document.addEventListener(e,function(v){v.preventDefault()},{passive:false})});
 document.addEventListener("touchmove",function(v){v.preventDefault()},{passive:false});
 function fail(t){load.style.display="flex";load.style.opacity=1;document.getElementById("bar").style.display="none";msg.textContent=t}
-var s=document.createElement("script");s.src="Build/b951235ff9699a62e3635b83ad0fdab5.loader.js";
+var s=document.createElement("script");s.src="Build/7486504b0217c6a04d660b3d3765c4d0.loader.js";
 s.onerror=function(){fail("게임을 받지 못했어요. 인터넷을 확인하고 새로고침해 주세요.")};
 s.onload=function(){
   createUnityInstance(cv,{
-    dataUrl:"Build/5374de2688d721ac46613399cd39462c.data.unityweb",
+    dataUrl:"Build/d91bb44234afe0f03e848c91de04ee5b.data.unityweb",
     frameworkUrl:"Build/2d7d415891270528857f28317fac620f.framework.js.unityweb",
-    codeUrl:"Build/4e202d7270bee767955c0baf51d27283.wasm.unityweb",
+    codeUrl:"Build/cae4e5daa51c72335489cede911f1103.wasm.unityweb",
     streamingAssetsUrl:"StreamingAssets",
     companyName:"LEAF",
     productName:"니니런",
